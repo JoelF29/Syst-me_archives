@@ -1,0 +1,20 @@
+# Logs
+logs/
+*.log
+
+# Fichiers temporaires
+*.tmp
+*~
+.*.swp
+
+# Archives de test
+archives/*.arch
+
+# Anciens fichiers C (si oubliés)
+*.o
+*.a
+
+# Fichiers de test volumineux
+archives/*.tar
+archives/toto*
+bfg-1.14.0.jar
